@@ -55,7 +55,7 @@ The design uses a high-contrast color scheme for maximum clarity and style.
 
 ```bash
 # Clone the repository
-git clone [ToDo-list]
+git clone https://github.com/alexmakarichowl/ToDo-list.git
 cd ToDo-list
 
 # Install packages
